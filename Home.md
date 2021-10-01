@@ -77,7 +77,7 @@ In addition, the different Eclipse IDE variants that can be derived from the sam
 
   <h3 style="color: chocolate;"> <span>&#10146;</span>Results of Adaptation </h3>
 
-  <p>We present in the following figure the result of Adaptation.: a set of blocks that are named automaticly  </p>
+  <p>We present in the following figure the result of Adaptation.: a set of blocks that are named automatically  </p>
 <p> All features have been assigned automatically to blocks, thanks to the word cloud that
 is used to name the identified blocks starting from words that are
 extracted from the elements names (extension, service, interface, etc.).</p>
