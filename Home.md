@@ -10,7 +10,7 @@
 
   <h2 id="title" style="text-align: center;">A Hybrid Approach for Software Architecture Product Lines Engineering</h2>
   
-   <p style="text-align: center;"> Mohamed Lamine Kerdoudi, Tewik Ziadi, Chouki Tibermacine, Salah Sadou</p>
+   <p style="text-align: center;"> <b>Mohamed Lamine Kerdoudi, Tewik Ziadi, Chouki Tibermacine, Salah Sadou </b></p>
    
    
    
