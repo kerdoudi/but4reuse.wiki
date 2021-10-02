@@ -12,7 +12,10 @@
   
    <p style="text-align: center;"> <b>Mohamed Lamine Kerdoudi, Tewik Ziadi, Chouki Tibermacine, Salah Sadou </b></p>
    
-   
+   <p style="text-align: center;">Computer Science Department University of Biskra, Algeria</p>
+   <p style="text-align: center;">Sorbonne Universit´e CNRS, LIP6, F-75005 Paris, France</p>
+<p style="text-align: center;">LIRMM, CNRS and Montpellier University, France</p>
+<p style="text-align: center;">IRISA, University of South Brittany, France</p>
    
   <p>In this web page, we present the implementation details of our approach.</p>
 
