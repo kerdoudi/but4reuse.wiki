@@ -71,15 +71,14 @@ In addition, the different Eclipse IDE variants that can be derived from the sam
       href="https://www.eclipse.org/downloads/packages/release/2020-03/r">https://www.eclipse.org/downloads/packages/release/2020-03/r</a>
   </p>
 
-  <img class="myImages" id="myImg" src="img/1_inputvars.png" alt="inputvars" style="width:100%;max-width:500px">
 
 ![1_inputvars](https://user-images.githubusercontent.com/5630009/135710680-0877463a-433f-4602-902d-f220cb8ea1ef.png)
 
   <h3 style="color: chocolate;"> <span>&#10146;</span>Selection of Software Architecture Adapter </h3>
   <p>The following figure shows how our Software Architecture Adapter has been selected: </p>
 
-  <img class="myImages" id="myImg" src="img/2_adapter_selection.png" alt="adapter_selection"
-    style="width:100%;max-width:500px">
+![2_adapter_selection](https://user-images.githubusercontent.com/5630009/135710799-73695d6f-732f-4b9d-b61c-c8f2aeed2024.png)
+
 
 
   <h3 style="color: chocolate;"> <span>&#10146;</span>Results of Adaptation </h3>
@@ -90,8 +89,9 @@ is used to name the identified blocks starting from words that are
 extracted from the elements names (extension, service, interface, etc.).</p>
   <p>The common part between all the variants represents the "Block 0" that is named "Eclipse core equinox". This
     represents the core components that must exist in each variant</p>
-  <img class="myImages" id="myImg" src="img/3_identifiedfeatures.png" alt="adapter_selection"
-    style="width:100%;max-width:400px">
+ 
+![3_identifiedfeatures](https://user-images.githubusercontent.com/5630009/135710803-f5979879-c2d8-4f91-bd6b-aa62918c0b92.png)
+
 
 
   <h2 id="Multi-views">3. Multi-views SAPL construction for Eclipse Software Architecture Variants</h2>
@@ -105,7 +105,8 @@ extracted from the elements names (extension, service, interface, etc.).</p>
   </p>
   <p>The following figure shows how to perform the action of creating SAPL </p>
 
-  <img class="myImages" id="myImg" src="img/4_sapl.png" alt="adapter_selection" style="width:100%;max-width:500px">
+
+![4_sapl](https://user-images.githubusercontent.com/5630009/135710804-35253389-34f7-4e98-8782-0ec490bc980e.png)
 
   <p>Several techniques have been proposed in the literature which aim to synthesize the feature model. We have reused
     the techniques that are integrated in the But4Reuse. In the first technique, we the SAPL has a flat organization
@@ -137,8 +138,8 @@ First, the SAPL can be visualized as
     a compact representation of all the assets of the SAPL in terms of "features". The following figure depicts the
     reconstructed SAPL using the alternative before hierarchy technique. </p>
 
-  <img class="myImages" id="myImg" src="img/5_visualize_sapl.png" alt="adapter_selection"
-    style="width:600%;max-width:1400px" height="300">
+![5_visualize_sapl](https://user-images.githubusercontent.com/5630009/135710805-d8539d73-aaab-4476-a500-fa85f71a1414.png)
+
   <p>Second, we enable the developer to click twice on a given feature in order to visualize its architecture, which can
     be opened in another editor. In this way, instead of visualizing the whole SAPL in one screen, we assist the
     developer to understand features progressively.</p>
@@ -146,16 +147,15 @@ First, the SAPL can be visualized as
     see in this model the component "Adapt History Model" provides an extension-point which is extended by several
     plugins.</p>
 
-  <img class="myImages" id="myImg" src="img/6_emf_feature.png" alt="adapter_selection"
-    style="width:100%;max-width:600px">
+  ![6_emf_feature](https://user-images.githubusercontent.com/5630009/135710807-37e2ae17-5844-443c-bf80-efe3696aa231.png)
+
 
   <h2 id="revvar">5. Reverse Engineering of the Eclipse Variants </h2>
 
   <p> Our plug-in can perform the software architecture recovering for each
     Eclipse variant as standalone function (not during the adaptation). We can see this in the following figure.</p>
 
-  <img class="myImages" id="myImg" src="img/7_re_eclipse_vars.png" alt="adapter_selection"
-    style="width:100%;max-width:600px">
+![7_re_eclipse_vars](https://user-images.githubusercontent.com/5630009/135710808-6a158563-7787-427e-b309-757b614bca9c.png)
 
   <p>In the current implementation, the software architecture of each Eclipse variant is recovered using a algorithm
     where the output architecture is presented as a flat organization. Our plug-in provides an extension-point for other
@@ -164,7 +164,7 @@ First, the SAPL can be visualized as
     predefined interface (named "ISoftwareArchitectureVariantRecovery") provided by our plug-in. The following figure
     shows the preference page for selecting the SAR algorithm.</p>
 
-  <img class="myImages" id="myImg" src="img/8_extend_re.png" alt="adapter_selection" style="width:100%;max-width:600px">
+![8_extend_re](https://user-images.githubusercontent.com/5630009/135710809-9f62b6f6-00c7-4606-aa1f-e9f50859febe.png)
 
   <h2 id="6sec">6. FeatureIDE Software Architecture Composer </h2>
   <p>In order to derive a new Eclipse Software Architecture variant, the developer can use our FeatureIDE Software
@@ -175,8 +175,8 @@ First, the SAPL can be visualized as
   <ol>
     <li>Generate the feature model using the existing function in But4Reuse.</li>
     <li>Create a new Feature IDE Project by selecting our Software Architecture Composer as in the following figure</li>
-    <img class="myImages" id="myImg" src="img/9_sa_composerselection.png" alt="adapter_selection"
-      style="width:100%;max-width:600px"><br>
+  ![9_sa_composerselection](https://user-images.githubusercontent.com/5630009/135710812-1231b478-1767-43c1-a23a-c4fd14c74554.png)
+
     <li>Copy the recovered SAPL and the generated feature model in the new created Project.</li>
     <li>Copy the assets (fragments of architectures) that are corresponding to the identified features into the
       "features" folder. </li>
@@ -185,7 +185,7 @@ First, the SAPL can be visualized as
       our composer generates a new Software Architecture variant by composing the reusable assets.</li>
 
       <br>
-    <img class="myImages" id="myImg" src="img/10_derive.png" alt="adapter_selection" style="width:100%;max-width:600px">
+![10_derive](https://user-images.githubusercontent.com/5630009/135710797-ed2ed4cf-ec6d-4673-93eb-da30c52d37bb.png)
   </ol>
 
   <p>The new architecture model (generated in the "bin" folder)  represents the structure of the selected features and their relationships without variability information, which is useful for the understanding purpose. 
