@@ -13,7 +13,7 @@
    <p style="text-align: center;"> <b>Mohamed Lamine Kerdoudi, Tewik Ziadi, Chouki Tibermacine, Salah Sadou </b></p>
    <ul>
     <li>Computer Science Department University of Biskra, Algeria</li>
-   <li>Sorbonne Universit´e CNRS, LIP6, F-75005 Paris, France</li>
+   <li>Sorbonne Université CNRS, LIP6, F-75005 Paris, France</li>
 <li>LIRMM, CNRS and Montpellier University, France</li>
 <li>IRISA, University of South Brittany, France</li>
    </ul>
