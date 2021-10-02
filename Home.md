@@ -73,6 +73,7 @@ In addition, the different Eclipse IDE variants that can be derived from the sam
 
   <img class="myImages" id="myImg" src="img/1_inputvars.png" alt="inputvars" style="width:100%;max-width:500px">
 
+![1_inputvars](https://user-images.githubusercontent.com/5630009/135710680-0877463a-433f-4602-902d-f220cb8ea1ef.png)
 
   <h3 style="color: chocolate;"> <span>&#10146;</span>Selection of Software Architecture Adapter </h3>
   <p>The following figure shows how our Software Architecture Adapter has been selected: </p>
