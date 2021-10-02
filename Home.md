@@ -6,6 +6,7 @@
 </head>
 
 <body>
+Welcome to the Software Architecture Product Lines Engineering wiki!
 
   <h2 id="title" style="text-align: center;">A Hybrid Approach for Software Architecture Product Lines Engineering</h2>
   
