@@ -16,6 +16,11 @@
    
   <p>In this web page, we present the implementation details of our approach.</p>
 
+
+
+
+
+
   <h3>Contents </h3>
   <ul>
     <li> <a href='#Abstract'>Abstract</a></li>
@@ -41,7 +46,7 @@
     services. This complex structure requires a considerable effort to understand all dependencies when building a new
     product. </p>
 
-  <p>Currently, if a developer wants to create a customized Eclipse-based IDE, she/he has to select one of the default products (available here: https://www.eclipse.org/downloads/packages/release) (for instance, IDE for C/C++ Developers) and then manually install new features which meet her/his requirements, before adding new functionality to the IDE. 
+  <p>Currently, if a developer wants to create a customized Eclipse-based IDE, she/he has to select one of the default products (available here: <a href="https://www.eclipse.org/downloads/packages/release">https://www.eclipse.org/downloads/packages/release</a>) (for instance, IDE for C/C++ Developers) and then manually install new features which meet her/his requirements, before adding new functionality to the IDE. 
 Besides, for a given set of Eclipse IDE variants, it is not easy to see the variability points among them. Developers often use ad-hoc mechanisms to manage variability and they do not benefit from the SPLE framework. It is difficult to create a new customized Eclipse IDE variant that only contains a set of desired features (not all the predefined features of an existing product). In fact, the developers should manually analyze and understand the components of the Eclipse IDE variants to identify the common features and then adding the desired features. This task is a cumbersome and error-prone activity for a developer, especially that in most cases Eclipse IDEs are too large and complex.  
 In addition, the different Eclipse IDE variants that can be derived from the same SPL must be able to evolve independently and without constraints. </p>
 
@@ -169,10 +174,8 @@ First, the SAPL can be visualized as
   <ol>
     <li>Generate the feature model using the existing function in But4Reuse.</li>
     <li>Create a new Feature IDE Project by selecting our Software Architecture Composer as in the following figure</li>
-
     <img class="myImages" id="myImg" src="img/9_sa_composerselection.png" alt="adapter_selection"
-      style="width:100%;max-width:600px">
-      <br>
+      style="width:100%;max-width:600px"><br>
     <li>Copy the recovered SAPL and the generated feature model in the new created Project.</li>
     <li>Copy the assets (fragments of architectures) that are corresponding to the identified features into the
       "features" folder. </li>
