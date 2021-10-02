@@ -11,12 +11,12 @@
   <h2 id="title" style="text-align: center;">A Hybrid Approach for Software Architecture Product Lines Engineering</h2>
   
    <p style="text-align: center;"> <b>Mohamed Lamine Kerdoudi, Tewik Ziadi, Chouki Tibermacine, Salah Sadou </b></p>
-   
-   <p style="text-align: center;">Computer Science Department University of Biskra, Algeria</p>
-   <p style="text-align: center;">Sorbonne Universit´e CNRS, LIP6, F-75005 Paris, France</p>
-<p style="text-align: center;">LIRMM, CNRS and Montpellier University, France</p>
-<p style="text-align: center;">IRISA, University of South Brittany, France</p>
-   
+   <ul>
+    <li>Computer Science Department University of Biskra, Algeria</li>
+   <li>Sorbonne Universit´e CNRS, LIP6, F-75005 Paris, France</li>
+<li>LIRMM, CNRS and Montpellier University, France</li>
+<li>IRISA, University of South Brittany, France</li>
+   </ul>
   <p>In this web page, we present the implementation details of our approach.</p>
 
 
@@ -182,7 +182,6 @@ First, the SAPL can be visualized as
     <li>Generate the feature model using the existing function in But4Reuse.</li>
     <li>Create a new Feature IDE Project by selecting our Software Architecture Composer as in the following figure</li>
   ![9_sa_composerselection](https://user-images.githubusercontent.com/5630009/135710812-1231b478-1767-43c1-a23a-c4fd14c74554.png)
-
     <li>Copy the recovered SAPL and the generated feature model in the new created Project.</li>
     <li>Copy the assets (fragments of architectures) that are corresponding to the identified features into the
       "features" folder. </li>
