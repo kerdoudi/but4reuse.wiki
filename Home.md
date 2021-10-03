@@ -209,8 +209,10 @@ First, the SAPL can be visualized as
     <li> Download our plugins from <a href="https://github.com/kerdoudi/but4reuse">https://github.com/kerdoudi/but4reuse</a> </li>
     <li> Use can a git client to get them. Clone URI <a href="https://github.com/kerdoudi/but4reuse.git">https://github.com/kerdoudi/but4reuse.git</a> , this way you will be able to easily update the frequent changes. Cloning a remote project is easy with EGit (Eclipse support for git), click on File -> Import, Git -> Projects from Git and then Clone URI <a href="https://github.com/kerdoudi/but4reuse.git">https://github.com/kerdoudi/but4reuse.git</a>. No port is normally needed and no user and password are needed. </li>
     <li> Alternatively, if you don't want to use git, you can download all the repository as a zip file https://github.com/kerdoudi/but4reuse/archive/master.zip and then import the projects in Eclipse. </li>
-    <li> Launch the source code (Right click in any project, Run as -> Eclipse Application) and the plugins will be loaded and a new eclipse will open. </li>
+    <li> You need to install FeatureIDE ( Our tools are built and tested on FeatureIDE 3.5 and 3.6)</li>
+    <li> To run, launch the source code (Right click in any project, Run as -> Eclipse Application) and the plugins will be loaded and a new eclipse will open. </li>
 <li> To use our Software Architecture Adapter and Software Architecture Composer please refer respectively to Section <a href='#EclipseSoftware'>2. Eclipse-Software Architectures Adapter </a>  and Section <a href='#6sec'>6. FeatureIDE Software Architecture Composer</a> </li>
+
   </ul>
    
 
