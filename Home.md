@@ -143,12 +143,11 @@ This editor is implemented using the following plugins:
   </ul>
 
 First, the SAPL can be visualized as
-    a compact representation of all the assets of the SAPL in terms of "features". The following figure depicts the
-    reconstructed SAPL using the alternative before hierarchy technique. </p>
+    a compact representation of all the assets of the SAPL in terms of "features". The following figure (To zoom right-click, open in new tab) depicts the reconstructed SAPL using the alternative before hierarchy technique. </p>
 
 ![5_visualize_saplzoom](https://user-images.githubusercontent.com/5630009/135711252-9889979c-5f43-484f-ae2f-609fd143f871.png)
 
-<img class="myImages" id="myImg" src="https://user-images.githubusercontent.com/5630009/135711252-9889979c-5f43-484f-ae2f-609fd143f871.png" alt="adapter_selection" style="width:500%;max-width:1000px">
+
   <p>Second, we enable the developer to click twice on a given feature in order to visualize its architecture, which can
     be opened in another editor. In this way, instead of visualizing the whole SAPL in one screen, we assist the
     developer to understand features progressively.</p>
