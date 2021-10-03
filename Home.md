@@ -66,9 +66,9 @@ In addition, the different Eclipse IDE variants that can be derived from the sam
   <ul>
     <li>decomposes the variants,</li>
     <li>identify the elements, </li>
-    <li>apply a similarity strategy between elements </li>
-    <li>identify structural dependencies </li>
-    <li>identify blocks and name features</li>
+    <li>apply a similarity strategy between elements, </li>
+    <li>identify structural dependencies, </li>
+    <li>identify blocks and name features.</li>
   </ul>
 
   <h3 style="color: chocolate;"> <span>&#10146;</span> Input Variants</h3>
@@ -199,8 +199,20 @@ First, the SAPL can be visualized as
 
 
   <h2 id="7installation">7. Installation instructions</h2>
+
+ <p>Our tools are built and tested on Eclipse-Modeling-2020-03-R. </p>
     
    <p> Follow the installation instructions </p>
+<ul>
+    <li> Download Eclipse-Modeling-2020-03-R distribution,</li>
+    <li> You need first to install BUT4Reuse Framework please refer to the BUT4Reuse Wiki <a href="https://github.com/but4reuse/but4reuse/wiki/Installation">https://github.com/but4reuse/but4reuse/wiki/Installation</a> </li>
+    <li> Download our plugins from <a href="https://github.com/kerdoudi/but4reuse">https://github.com/kerdoudi/but4reuse</a> </li>
+    <li> Use can a git client to get them. Clone URI <a href="https://github.com/kerdoudi/but4reuse.git">https://github.com/kerdoudi/but4reuse.git</a> , this way you will be able to easily update the frequent changes. Cloning a remote project is easy with EGit (Eclipse support for git), click on File -> Import, Git -> Projects from Git and then Clone URI <a href="https://github.com/kerdoudi/but4reuse.git">https://github.com/kerdoudi/but4reuse.git</a>. No port is normally needed and no user and password are needed. </li>
+    <li> Alternatively, if you don't want to use git, you can download all the repository as a zip file https://github.com/kerdoudi/but4reuse/archive/master.zip and then import the projects in Eclipse. </li>
+    <li> Launch the source code (Right click in any project, Run as -> Eclipse Application) and the plugins will be loaded and a new eclipse will open. </li>
+<li> To use our Software Architecture Adapter and Software Architecture Composer please refer respectively to Section <a href='#EclipseSoftware'>2. Eclipse-Software Architectures Adapter </a>  and Section <a href='#6sec'>6. FeatureIDE Software Architecture Composer</a> </li>
+  </ul>
+   
 
   </body>
 
