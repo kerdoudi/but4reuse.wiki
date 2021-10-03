@@ -114,6 +114,8 @@ extracted from the elements names (extension, service, interface, etc.).</p>
 
 ![4_sapl](https://user-images.githubusercontent.com/5630009/135710804-35253389-34f7-4e98-8782-0ec490bc980e.png)
 
+  <img class="myImages" id="myImg" src="https://user-images.githubusercontent.com/5630009/135710804-35253389-34f7-4e98-8782-0ec490bc980e.png" alt="adapter_selection" style="width:100%;max-width:500px">
+
   <p>Several techniques have been proposed in the literature which aim to synthesize the feature model. We have reused
     the techniques that are integrated in the But4Reuse. In the first technique, we the SAPL has a flat organization
     (all the features have the same level). The second technique is "the alternative before hierarchy model". It is
