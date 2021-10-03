@@ -114,7 +114,7 @@ extracted from the elements names (extension, service, interface, etc.).</p>
 
 ![4_sapl](https://user-images.githubusercontent.com/5630009/135710804-35253389-34f7-4e98-8782-0ec490bc980e.png)
 
-  <img class="myImages" id="myImg" src="https://user-images.githubusercontent.com/5630009/135710804-35253389-34f7-4e98-8782-0ec490bc980e.png" alt="adapter_selection" style="width:100%;max-width:500px">
+  
 
   <p>Several techniques have been proposed in the literature which aim to synthesize the feature model. We have reused
     the techniques that are integrated in the But4Reuse. In the first technique, we the SAPL has a flat organization
@@ -148,6 +148,7 @@ First, the SAPL can be visualized as
 
 ![5_visualize_saplzoom](https://user-images.githubusercontent.com/5630009/135711252-9889979c-5f43-484f-ae2f-609fd143f871.png)
 
+<img class="myImages" id="myImg" src="https://user-images.githubusercontent.com/5630009/135711252-9889979c-5f43-484f-ae2f-609fd143f871.png" alt="adapter_selection" style="width:500%;max-width:1000px">
   <p>Second, we enable the developer to click twice on a given feature in order to visualize its architecture, which can
     be opened in another editor. In this way, instead of visualizing the whole SAPL in one screen, we assist the
     developer to understand features progressively.</p>
