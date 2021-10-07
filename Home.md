@@ -212,6 +212,7 @@ First, the SAPL can be visualized as
     <li> Alternatively, if you don't want to use git, you can download all the repository as a zip file https://github.com/kerdoudi/but4reuse/archive/master.zip and then import the projects in Eclipse. </li>
     <li> You need to install FeatureIDE (our tools are built and tested on FeatureIDE 3.6)</li>
    <li> You need to install Graphical Modeling Framework (GMF) Tooling SDK (our tools are built and tested on GMF 3.3.1). </li>
+   <li> Download into your home directory the source code folder from the link <a href="https://drive.google.com/drive/folders/1gNri740IZJNeINXIoYqzNFWdRxcdOF3b?usp=sharing">https://drive.google.com/drive/folders/1gNri740IZJNeINXIoYqzNFWdRxcdOF3b?usp=sharing</a> </li>
     <li> To run, launch the source code (Right click in any project, Run as -> Eclipse Application) and the plugins will be loaded and a new eclipse will open. </li>
 <li> To use our Software Architecture Adapter and Software Architecture Composer please refer respectively to Section <a href='#EclipseSoftware'>2. Eclipse-Software Architectures Adapter </a>  and Section <a href='#6sec'>6. FeatureIDE Software Architecture Composer</a> </li>
 
