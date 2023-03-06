@@ -19,7 +19,7 @@
    </ul>
   <p>In this web page, we present the implementation details of our approach.</p>
 
-<p> Please cite as: Kerdoudi, Mohamed Lamine, Tewfik Ziadi, Chouki Tibermacine, and Salah Sadou. "A novel approach for Software Architecture Product Line Engineering." Journal of Systems and Software 186 (2022): 111191.  [https://doi.org/10.1016/j.jss.2021.111191](https://doi.org/10.1016/j.jss.2021.111191)
+<p> Please cite as: Kerdoudi, Mohamed Lamine, Tewfik Ziadi, Chouki Tibermacine, and Salah Sadou. "A novel approach for Software Architecture Product Line Engineering." Journal of Systems and Software 186 (2022): 111191.  https://doi.org/10.1016/j.jss.2021.111191
 
 
 
